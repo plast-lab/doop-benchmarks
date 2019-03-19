@@ -41,3 +41,7 @@ get "com.facebook.lite_85.0.0.10.176-96581738_minAPI9(x86)(nodpi)_apkmirror.com.
 LOCAL_DIR="android-benchmarks/fb-messenger"
 ART_DIR="${BENCHMARKS}/Android/fb-messenger"
 get "com.facebook.orca_108.0.0.20.70-51652268_minAPI21.apk"
+
+LOCAL_DUR="android-benchmarks/uber"
+ART_DIR="${BENCHMARKS}/Android/uber"
+get "com.ubercab_4.208.10002-35343_minAPI16(armeabi-v7a)(nodpi)_apkmirror.com.apk"
