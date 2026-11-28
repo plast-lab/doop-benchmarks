@@ -1,0 +1,7 @@
+IMPLEMENTOR="The Android Open Source Project (built by Robolectric)"
+ANDROID_VERSION="8.0"
+ANDROID_API_LEVEL="26"
+ANDROID_ALL_VERSION="8.0.0_r4-robolectric-r1"
+JAVA_PLATFORM="java_8 (jdk-classes-not-in-android.jar: its classes that android.jar does not define)"
+SOURCE="https://repo1.maven.org/maven2/org/robolectric/android-all/8.0.0_r4-robolectric-r1/android-all-8.0.0_r4-robolectric-r1.jar"
+SHA1="30f97bebb50be3a1af9e12cb999360e1cdd2aaa5"

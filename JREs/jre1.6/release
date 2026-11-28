@@ -1,0 +1,4 @@
+IMPLEMENTOR="Azul Systems, Inc."
+IMPLEMENTOR_VERSION="Zulu6.22.0.3"
+JAVA_VERSION="1.6.0_119"
+SOURCE="https://cdn.azul.com/zulu/bin/zulu6.22.0.3-jdk6.0.119-linux_x64.tar.gz"

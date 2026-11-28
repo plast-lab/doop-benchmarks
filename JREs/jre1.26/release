@@ -1,0 +1,3 @@
+IMPLEMENTOR="Azul Systems, Inc."
+JAVA_VERSION="26.0.2.1"
+SOURCE="https://cdn.azul.com/zulu/bin/zulu26.32.203-ca-jdk26.0.2.1-linux_x64.tar.gz"

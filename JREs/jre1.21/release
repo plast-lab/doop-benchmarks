@@ -1,0 +1,6 @@
+IMPLEMENTOR="Azul Systems, Inc."
+IMPLEMENTOR_VERSION="Zulu21.54+201-CA"
+JAVA_RUNTIME_VERSION="21.0.13.1+2-LTS"
+JAVA_VERSION="21.0.13.1"
+JAVA_VERSION_DATE="2026-11-17"
+SOURCE="https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-linux_x64.tar.gz"

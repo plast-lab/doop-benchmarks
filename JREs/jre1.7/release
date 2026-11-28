@@ -1,0 +1,4 @@
+IMPLEMENTOR="OpenJDK"
+JAVA_VERSION="1.7.0_95"
+DEBUG="full debug information (line numbers and local variable tables)"
+SOURCE="doop-benchmarks history: JREs/jre1.7.0_95_debug (no public Java 7 build has local variable tables)"

@@ -1,0 +1,5 @@
+IMPLEMENTOR="Azul Systems, Inc."
+IMPLEMENTOR_VERSION="Zulu18.32+13-CA"
+JAVA_VERSION="18.0.2.1"
+JAVA_VERSION_DATE="2022-08-18"
+SOURCE="https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jdk18.0.2.1-linux_x64.tar.gz"

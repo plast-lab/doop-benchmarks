@@ -1,0 +1,5 @@
+IMPLEMENTOR="OpenJDK"
+JAVA_VERSION="1.8.0_121"
+JAVA_RUNTIME_VERSION="1.8.0_121-b14"
+DEBUG="full debug information (line numbers and local variable tables)"
+SOURCE="doop-benchmarks history: JREs/jre1.8.0_131 (which holds 1.8.0_121-b14; no public Java 8 build has local variable tables)"

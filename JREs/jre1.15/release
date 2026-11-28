@@ -1,0 +1,3 @@
+IMPLEMENTOR="Azul Systems, Inc."
+JAVA_VERSION="15.0.10"
+SOURCE="https://cdn.azul.com/zulu/bin/zulu15.46.17-ca-jdk15.0.10-linux_x64.tar.gz"

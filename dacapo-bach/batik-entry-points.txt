@@ -1,0 +1,5 @@
+# Entry points of batik's DaCapo harness driver org.dacapo.harness.Batik (from dacapo-bach/batik.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Batik: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.Batik: void iterate(java.lang.String)>
+<org.dacapo.harness.Batik: void prepare(java.lang.String)>

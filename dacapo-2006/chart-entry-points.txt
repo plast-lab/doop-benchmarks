@@ -1,0 +1,4 @@
+# Entry points of chart's DaCapo harness driver dacapo.chart.ChartHarness (from dacapo-2006/chart.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<dacapo.chart.ChartHarness: void <init>(dacapo.parser.Config,java.io.File)>
+<dacapo.chart.ChartHarness: void iterate(java.lang.String)>

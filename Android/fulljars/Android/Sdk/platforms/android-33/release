@@ -1,0 +1,7 @@
+IMPLEMENTOR="The Android Open Source Project (built by Robolectric)"
+ANDROID_VERSION="13"
+ANDROID_API_LEVEL="33"
+ANDROID_ALL_VERSION="13-robolectric-9030017"
+JAVA_PLATFORM="java_11 (jdk-classes-not-in-android.jar: its classes that android.jar does not define)"
+SOURCE="https://repo1.maven.org/maven2/org/robolectric/android-all/13-robolectric-9030017/android-all-13-robolectric-9030017.jar"
+SHA1="6f1de3639fb19379abaa68b9f29d10cd6653047f"

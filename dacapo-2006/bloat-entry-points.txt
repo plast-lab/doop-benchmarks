@@ -1,0 +1,6 @@
+# Entry points of bloat's DaCapo harness driver dacapo.bloat.BloatHarness (from dacapo-2006/bloat.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<dacapo.bloat.BloatHarness: void <init>(dacapo.parser.Config,java.io.File)>
+<dacapo.bloat.BloatHarness: void cleanup()>
+<dacapo.bloat.BloatHarness: void iterate(java.lang.String)>
+<dacapo.bloat.BloatHarness: void prepare()>

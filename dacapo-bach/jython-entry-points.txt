@@ -1,0 +1,5 @@
+# Entry points of jython's DaCapo harness driver org.dacapo.harness.Jython (from dacapo-bach/jython.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Jython: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.Jython: void cleanup()>
+<org.dacapo.harness.Jython: void iterate(java.lang.String)>

@@ -1,0 +1,7 @@
+# Entry points of sunflow's DaCapo harness driver org.dacapo.harness.Sunflow (from dacapo-chopin/sunflow/harness/sunflow-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Sunflow: boolean validate(java.lang.String)>
+<org.dacapo.harness.Sunflow: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Sunflow: void iterate(java.lang.String)>
+<org.dacapo.harness.Sunflow: void preIteration(java.lang.String)>
+<org.dacapo.harness.Sunflow: void prepare()>

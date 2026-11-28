@@ -1,0 +1,4 @@
+IMPLEMENTOR="Sun Microsystems, Inc."
+JAVA_VERSION="1.4.2_30"
+JAVA_RUNTIME_VERSION="1.4.2_30-b04"
+SOURCE="Oracle Java Archive: j2sdk-1_4_2_30-solaris-i586.tar.Z (SUNWj3rt/reloc/j2se/jre/lib: rt.jar, jce.jar, jsse.jar)"

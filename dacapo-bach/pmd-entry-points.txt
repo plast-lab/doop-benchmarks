@@ -1,0 +1,5 @@
+# Entry points of pmd's DaCapo harness driver org.dacapo.harness.Pmd (from dacapo-bach/pmd.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Pmd: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.Pmd: void iterate(java.lang.String)>
+<org.dacapo.harness.Pmd: void prepare(java.lang.String)>

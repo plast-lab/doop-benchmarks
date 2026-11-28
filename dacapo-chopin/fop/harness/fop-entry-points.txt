@@ -1,0 +1,6 @@
+# Entry points of fop's DaCapo harness driver org.dacapo.harness.Fop (from dacapo-chopin/fop/harness/fop-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Fop: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Fop: void augmentSystemProperties(java.util.Properties)>
+<org.dacapo.harness.Fop: void iterate(java.lang.String)>
+<org.dacapo.harness.Fop: void prepare(java.lang.String)>

@@ -1,0 +1,12 @@
+benchmark,app_regex,notes
+avrora,avrora.*:cck.*:jintgen.*,
+batik,org.apache.batik.*,
+eclipse,org.eclipse.jdt.*,
+h2,org.h2.*,
+jython,org.python.*,
+luindex,org.apache.lucene.*,
+lusearch,org.apache.lucene.*,
+pmd,net.sourceforge.pmd.*,
+sunflow,org.sunflow.*,
+tradebeans,org.apache.geronimo.*,no DayTrader classes in the jars (DayTrader is deployed into Geronimo as an EAR): the application is the Geronimo server
+xalan,org.apache.xalan.*:org.apache.xpath.*:org.apache.xml.dtm.*:org.apache.xml.res.*:org.apache.xml.serializer.*:org.apache.xml.utils.*,

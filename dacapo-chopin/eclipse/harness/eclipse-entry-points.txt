@@ -1,0 +1,8 @@
+# Entry points of eclipse's DaCapo harness driver org.dacapo.harness.Eclipse (from dacapo-chopin/eclipse/harness/eclipse-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Eclipse: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Eclipse: void cleanup()>
+<org.dacapo.harness.Eclipse: void iterate(java.lang.String)>
+<org.dacapo.harness.Eclipse: void javaVersionCheck()>
+<org.dacapo.harness.Eclipse: void postIteration(java.lang.String)>
+<org.dacapo.harness.Eclipse: void preIteration(java.lang.String)>

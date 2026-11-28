@@ -1,0 +1,5 @@
+# Entry points of jme's DaCapo harness driver org.dacapo.harness.JME (from dacapo-chopin/jme/harness/jme-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.JME: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.JME: void iterate(java.lang.String)>
+<org.dacapo.harness.JME: void prepare(java.lang.String)>

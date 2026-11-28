@@ -1,0 +1,8 @@
+# Entry points of luindex's DaCapo harness driver org.dacapo.harness.Luindex (from dacapo-chopin/luindex/harness/luindex-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Luindex: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Luindex: void cleanup()>
+<org.dacapo.harness.Luindex: void iterate(java.lang.String)>
+<org.dacapo.harness.Luindex: void javaVersionCheck()>
+<org.dacapo.harness.Luindex: void postIteration(java.lang.String)>
+<org.dacapo.harness.Luindex: void preIteration(java.lang.String)>

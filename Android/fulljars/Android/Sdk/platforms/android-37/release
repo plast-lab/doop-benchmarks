@@ -1,0 +1,7 @@
+IMPLEMENTOR="The Android Open Source Project (built by Robolectric)"
+ANDROID_VERSION="17"
+ANDROID_API_LEVEL="37"
+ANDROID_ALL_VERSION="17-robolectric-16653203"
+JAVA_PLATFORM="java_21 (jdk-classes-not-in-android.jar: its classes that android.jar does not define)"
+SOURCE="https://repo1.maven.org/maven2/org/robolectric/android-all/17-robolectric-16653203/android-all-17-robolectric-16653203.jar"
+SHA1="c365808bd605a5c7f9929054e199ca6d32f1eb88"

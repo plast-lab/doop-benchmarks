@@ -1,0 +1,7 @@
+# Entry points of tradebeans's DaCapo harness driver org.dacapo.harness.Tradebeans (from dacapo-bach/tradebeans.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Tradebeans: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.Tradebeans: void cleanup()>
+<org.dacapo.harness.Tradebeans: void iterate(java.lang.String)>
+<org.dacapo.harness.Tradebeans: void prepare()>
+<org.dacapo.harness.Tradebeans: void prepare(java.lang.String)>

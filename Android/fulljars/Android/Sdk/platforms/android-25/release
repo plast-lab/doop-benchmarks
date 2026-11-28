@@ -1,0 +1,7 @@
+IMPLEMENTOR="The Android Open Source Project (built by Robolectric)"
+ANDROID_VERSION="7.1"
+ANDROID_API_LEVEL="25"
+ANDROID_ALL_VERSION="7.1.0_r7-robolectric-r1"
+JAVA_PLATFORM="java_8 (jdk-classes-not-in-android.jar: its classes that android.jar does not define)"
+SOURCE="https://repo1.maven.org/maven2/org/robolectric/android-all/7.1.0_r7-robolectric-r1/android-all-7.1.0_r7-robolectric-r1.jar"
+SHA1="770120fe70fe7a0a805c36f2436100d5b82eeafa"

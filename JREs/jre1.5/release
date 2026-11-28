@@ -1,0 +1,4 @@
+IMPLEMENTOR="Sun Microsystems, Inc."
+JAVA_VERSION="1.5.0_22"
+JAVA_RUNTIME_VERSION="1.5.0_22-b03"
+SOURCE="http://archive.debian.org/debian/pool/non-free/s/sun-java5/ (sun-java5-bin_1.5.0-22-0lenny1_amd64.deb: rt.jar; sun-java5-jre_1.5.0-22-0lenny1_all.deb: jce.jar, jsse.jar)"

@@ -1,0 +1,6 @@
+# Entry points of spring's DaCapo harness driver org.dacapo.harness.Spring (from dacapo-chopin/spring/harness/spring-harness.jar),
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Spring: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Spring: void iterate(java.lang.String)>
+<org.dacapo.harness.Spring: void preIteration(java.lang.String)>
+<org.dacapo.harness.Spring: void prepare(java.lang.String)>
