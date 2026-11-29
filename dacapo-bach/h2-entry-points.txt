@@ -1,4 +1,4 @@
-# Entry points of h2's DaCapo harness driver org.dacapo.harness.H2 (from dacapo-bach/h2.jar),
+# Entry points of h2's DaCapo harness driver org.dacapo.harness.H2,
 # for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
 <org.dacapo.harness.H2: void <init>(org.dacapo.parser.Config,java.io.File)>
 <org.dacapo.harness.H2: void cleanup()>

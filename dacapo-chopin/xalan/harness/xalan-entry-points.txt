@@ -1,5 +1,0 @@
-# Entry points of xalan's DaCapo harness driver org.dacapo.harness.Xalan (from dacapo-chopin/xalan/harness/xalan-harness.jar),
-# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
-<org.dacapo.harness.Xalan: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
-<org.dacapo.harness.Xalan: void iterate(java.lang.String)>
-<org.dacapo.harness.Xalan: void preIteration(java.lang.String)>

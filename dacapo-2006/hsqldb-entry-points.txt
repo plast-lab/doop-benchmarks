@@ -1,4 +1,4 @@
-# Entry points of hsqldb's DaCapo harness driver dacapo.hsqldb.HsqldbHarness (from dacapo-2006/hsqldb.jar),
+# Entry points of hsqldb's DaCapo harness driver dacapo.hsqldb.HsqldbHarness,
 # for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
 <dacapo.hsqldb.HsqldbHarness: void <init>(dacapo.parser.Config,java.io.File)>
 <dacapo.hsqldb.HsqldbHarness: void iterate(java.lang.String)>

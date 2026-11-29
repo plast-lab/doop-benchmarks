@@ -1,0 +1,4 @@
+# Entry points of lusearch-fix's DaCapo harness driver org.dacapo.harness.LusearchFix,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.LusearchFix: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.LusearchFix: void iterate(java.lang.String)>

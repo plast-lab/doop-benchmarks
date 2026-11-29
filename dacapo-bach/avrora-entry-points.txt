@@ -1,5 +1,6 @@
-# Entry points of avrora's DaCapo harness driver org.dacapo.harness.Avrora (from dacapo-bach/avrora.jar),
+# Entry points of avrora's DaCapo harness driver org.dacapo.harness.Avrora,
 # for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
 <org.dacapo.harness.Avrora: void <init>(org.dacapo.parser.Config,java.io.File)>
+<org.dacapo.harness.Avrora: void augmentSystemProperties(java.util.Properties)>
 <org.dacapo.harness.Avrora: void iterate(java.lang.String)>
 <org.dacapo.harness.Avrora: void prepare(java.lang.String)>

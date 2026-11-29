@@ -1,0 +1,7 @@
+# Entry points of tradesoap's DaCapo harness driver org.dacapo.harness.Tradesoap,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Tradesoap: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Tradesoap: void cleanup()>
+<org.dacapo.harness.Tradesoap: void iterate(java.lang.String)>
+<org.dacapo.harness.Tradesoap: void preIteration(java.lang.String)>
+<org.dacapo.harness.Tradesoap: void prepare(java.lang.String)>

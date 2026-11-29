@@ -1,5 +1,0 @@
-# Entry points of graphchi's DaCapo harness driver org.dacapo.harness.GraphChi (from dacapo-chopin/graphchi/harness/graphchi-harness.jar),
-# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
-<org.dacapo.harness.GraphChi: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
-<org.dacapo.harness.GraphChi: void iterate(java.lang.String)>
-<org.dacapo.harness.GraphChi: void prepare(java.lang.String)>

@@ -1,0 +1,8 @@
+# Entry points of tomcat's DaCapo harness driver org.dacapo.harness.Tomcat,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Tomcat: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Tomcat: void cleanup()>
+<org.dacapo.harness.Tomcat: void iterate(java.lang.String)>
+<org.dacapo.harness.Tomcat: void postIteration(java.lang.String)>
+<org.dacapo.harness.Tomcat: void postIterationCleanup(java.lang.String)>
+<org.dacapo.harness.Tomcat: void prepare(java.lang.String)>

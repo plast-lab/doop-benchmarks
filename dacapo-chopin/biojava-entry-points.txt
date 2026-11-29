@@ -1,0 +1,5 @@
+# Entry points of biojava's DaCapo harness driver org.dacapo.harness.BioJava,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.BioJava: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.BioJava: void iterate(java.lang.String)>
+<org.dacapo.harness.BioJava: void prepare(java.lang.String)>

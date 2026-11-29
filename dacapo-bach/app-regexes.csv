@@ -1,12 +1,13 @@
-benchmark,app_regex,notes
-avrora,avrora.*:cck.*:jintgen.*,
-batik,org.apache.batik.*,
-eclipse,org.eclipse.jdt.*,
-h2,org.h2.*,
-jython,org.python.*,
-luindex,org.apache.lucene.*,
-lusearch,org.apache.lucene.*,
-pmd,net.sourceforge.pmd.*,
-sunflow,org.sunflow.*,
-tradebeans,org.apache.geronimo.*,no DayTrader classes in the jars (DayTrader is deployed into Geronimo as an EAR): the application is the Geronimo server
-xalan,org.apache.xalan.*:org.apache.xpath.*:org.apache.xml.dtm.*:org.apache.xml.res.*:org.apache.xml.serializer.*:org.apache.xml.utils.*,
+benchmark,app_regex,platform,notes
+avrora,avrora.*:cck.*:jintgen.*,,
+batik,org.apache.batik.*,java_8_oracle,needs Oracle's com.sun.image.codec.jpeg: run on Oracle's JDK 8 and analyzed on its platform
+eclipse,org.eclipse.jdt.*,,
+h2,org.h2.*,,
+jython,org.python.*,,
+luindex,org.apache.lucene.*,,
+lusearch,org.apache.lucene.*,,
+lusearch-fix,org.apache.lucene.*,,"lusearch with Lucene's LUCENE-1800 fix, which DaCapo recommends using in its place"
+pmd,net.sourceforge.pmd.*,,
+sunflow,org.sunflow.*,,
+tradebeans,org.apache.geronimo.*,,
+xalan,org.apache.xalan.*:org.apache.xpath.*:org.apache.xml.dtm.*:org.apache.xml.res.*:org.apache.xml.serializer.*:org.apache.xml.utils.*,,

@@ -1,4 +1,4 @@
-# Entry points of luindex's DaCapo harness driver dacapo.luindex.LuindexHarness (from dacapo-2006/luindex.jar),
+# Entry points of luindex's DaCapo harness driver dacapo.luindex.LuindexHarness,
 # for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
 <dacapo.luindex.LuindexHarness: void <init>(dacapo.parser.Config,java.io.File)>
 <dacapo.luindex.LuindexHarness: void cleanup()>

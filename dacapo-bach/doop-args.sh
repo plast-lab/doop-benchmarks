@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Doop arguments for a DaCapo 9.12 (Bach) benchmark: the program as DaCapo runs
-# it, from its harness (Harness, in the benchmark's jar), with every main() of the
-# program also an entry point (--discover-main-methods). The harness creates the
-# benchmark's driver reflectively from its config: the TamiFlex log resolves
-# that, and the entry points file keeps the driver reachable without the log.
-# TAMIFLEX_SIZE=small|large|huge|default picks another log (default: <bench>-tamiflex.log).
+# Doop arguments for a DaCapo 9.12 (Bach) benchmark: the program as DaCapo runs it, from its
+# harness (--main Harness), with every main() of the program also an entry point
+# (--discover-main-methods). The harness creates the benchmark's driver
+# reflectively from its configuration: the TamiFlex log resolves that, and the
+# entry points file keeps the driver reachable without the log. The jars, log and
+# entry points are built by ../capture-dacapo.sh, on the Java build of java_8.
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
 usage() {
@@ -20,17 +20,11 @@ TAMIFLEX=1
 [ "${2:-}" = "--no-tamiflex" ] && TAMIFLEX=0
 REGEX="$(awk -F, -v b="${BENCH}" 'NR > 1 && $1 == b { print $2 }' "${DIR}/app-regexes.csv")"
 [ -n "${REGEX}" ] || usage
+# The benchmark's own platform, where app-regexes.csv gives one (batik: java_8_oracle).
+BENCH_PLATFORM="$(awk -F, -v b="${BENCH}" 'NR > 1 && $1 == b { print $3 }' "${DIR}/app-regexes.csv")"
 ARGS=(-i "${DIR}/${BENCH}.jar" -l "${DIR}/${BENCH}-deps.jar"
       --main Harness --discover-main-methods
       --entry-points "${DIR}/${BENCH}-entry-points.txt"
-      --regex "${REGEX}" --platform "${PLATFORM:-java_8}")
-if [ "${TAMIFLEX}" = 1 ]; then
-    LOG="${DIR}/${BENCH}-tamiflex${TAMIFLEX_SIZE:+-${TAMIFLEX_SIZE}}.log"
-    if [ ! -f "${LOG}" ]; then
-        SIZES="$(cd "${DIR}" && ls "${BENCH}"-tamiflex-*.log 2>/dev/null | sed "s/^${BENCH}-tamiflex-//; s/\.log$//" | tr '\n' ' ' || true)"
-        echo "No TamiFlex log ${LOG}: ${BENCH} has the default log${SIZES:+ and TAMIFLEX_SIZE=${SIZES% }}." >&2
-        exit 1
-    fi
-    ARGS+=(--tamiflex "${LOG}")
-fi
+      --regex "${REGEX}" --platform "${PLATFORM:-${BENCH_PLATFORM:-java_8}}")
+[ "${TAMIFLEX}" = 1 ] && ARGS+=(--tamiflex "${DIR}/${BENCH}-tamiflex.log")
 echo "${ARGS[@]}"

@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Doop arguments for a DaCapo 2006 benchmark: the program as DaCapo runs it,
-# from its harness (Harness, in the benchmark's jar), with every main() of the
-# program also an entry point (--discover-main-methods). The harness creates the
-# benchmark's driver reflectively from its config: the TamiFlex log resolves
-# that, and the entry points file keeps the driver reachable without the log.
+# Doop arguments for a DaCapo 2006 benchmark: the program as DaCapo runs it, from its
+# harness (--main Harness), with every main() of the program also an entry point
+# (--discover-main-methods). The harness creates the benchmark's driver
+# reflectively from its configuration: the TamiFlex log resolves that, and the
+# entry points file keeps the driver reachable without the log. The jars, log and
+# entry points are built by ../capture-dacapo.sh, on the Java build of java_8.
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
 usage() {
@@ -19,9 +20,11 @@ TAMIFLEX=1
 [ "${2:-}" = "--no-tamiflex" ] && TAMIFLEX=0
 REGEX="$(awk -F, -v b="${BENCH}" 'NR > 1 && $1 == b { print $2 }' "${DIR}/app-regexes.csv")"
 [ -n "${REGEX}" ] || usage
+# The benchmark's own platform, where app-regexes.csv gives one (batik: java_8_oracle).
+BENCH_PLATFORM="$(awk -F, -v b="${BENCH}" 'NR > 1 && $1 == b { print $3 }' "${DIR}/app-regexes.csv")"
 ARGS=(-i "${DIR}/${BENCH}.jar" -l "${DIR}/${BENCH}-deps.jar"
       --main Harness --discover-main-methods
       --entry-points "${DIR}/${BENCH}-entry-points.txt"
-      --regex "${REGEX}" --platform "${PLATFORM:-java_7}")
+      --regex "${REGEX}" --platform "${PLATFORM:-${BENCH_PLATFORM:-java_8}}")
 [ "${TAMIFLEX}" = 1 ] && ARGS+=(--tamiflex "${DIR}/${BENCH}-tamiflex.log")
 echo "${ARGS[@]}"

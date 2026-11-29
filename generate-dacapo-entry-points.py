@@ -1,19 +1,15 @@
 #!/usr/bin/env python3
 """
-Writes, for every DaCapo benchmark of this repository, a file with the entry
-points of its harness driver (for Doop's --entry-points):
-
-  dacapo-2006/<bench>-entry-points.txt              (dacapo.<bench>.<Bench>Harness)
-  dacapo-bach/<bench>-entry-points.txt              (org.dacapo.harness.<Bench>)
-  dacapo-chopin/<bench>/harness/<bench>-entry-points.txt   (org.dacapo.harness.<Bench>)
+Writes the entry points of a DaCapo benchmark's harness driver, for Doop's
+--entry-points: the driver's constructors and the instance methods the harness
+calls on it (non-static, non-private).
 
 The harness creates the driver reflectively, from the class name in the
-benchmark's configuration file. With the benchmark's TamiFlex log the analysis
-resolves that; without it, these entry points (the driver's constructors and
-the instance methods the harness calls on it) keep the benchmark reachable from
-the harness. The files are committed; rerun this only after changing a harness.
+benchmark's configuration. With the benchmark's TamiFlex log the analysis
+resolves that; without it, these entry points keep the benchmark reachable from
+the harness. capture-dacapo.sh runs this for every benchmark it builds.
 
-Needs a JDK (javap). Usage: generate-dacapo-entry-points.py
+Needs a JDK (javap). Usage: generate-dacapo-entry-points.py JAR DRIVER_CLASS OUT BENCH
 """
 
 import os
@@ -21,8 +17,6 @@ import re
 import subprocess
 import sys
 import zipfile
-
-ROOT = os.path.dirname(os.path.abspath(__file__))
 
 PRIMITIVES = {'B': 'byte', 'C': 'char', 'D': 'double', 'F': 'float', 'I': 'int',
               'J': 'long', 'S': 'short', 'Z': 'boolean', 'V': 'void'}
@@ -78,52 +72,26 @@ def driver_entry_points(jar, cls):
     return sorted(set(result))
 
 
-def write(path, bench, cls, jar, entries):
+def write(path, bench, cls, entries):
     with open(path, 'w') as f:
-        f.write('# Entry points of %s\'s DaCapo harness driver %s (from %s),\n' % (bench, cls, os.path.relpath(jar, ROOT)))
+        f.write('# Entry points of %s\'s DaCapo harness driver %s,\n' % (bench, cls))
         f.write('# for Doop\'s --entry-points. Written by generate-dacapo-entry-points.py.\n')
         for e in entries:
             f.write(e + '\n')
-    print('%-55s %d entry points' % (os.path.relpath(path, ROOT), len(entries)))
-
-
-def class_in(jar, cls):
-    with zipfile.ZipFile(jar) as z:
-        return cls.replace('.', '/') + '.class' in z.namelist()
 
 
 def main():
-    status = 0
-    suites = [
-        ('dacapo-2006', lambda b: 'dacapo.%s.%sHarness' % (b, b.capitalize()),
-         lambda b: os.path.join(ROOT, 'dacapo-2006', b + '.jar'),
-         lambda b: os.path.join(ROOT, 'dacapo-2006', b + '-entry-points.txt')),
-        ('dacapo-bach', lambda b: 'org.dacapo.harness.' + b.capitalize(),
-         lambda b: os.path.join(ROOT, 'dacapo-bach', b + '.jar'),
-         lambda b: os.path.join(ROOT, 'dacapo-bach', b + '-entry-points.txt')),
-        ('dacapo-chopin', None,
-         lambda b: os.path.join(ROOT, 'dacapo-chopin', b, 'harness', b + '-harness.jar'),
-         lambda b: os.path.join(ROOT, 'dacapo-chopin', b, 'harness', b + '-entry-points.txt')),
-    ]
-    for suite, cls_of, jar_of, out_of in suites:
-        csv = os.path.join(ROOT, suite, 'app-regexes.csv')
-        benches = [l.split(',')[0] for l in open(csv).read().splitlines()[1:] if l.strip()]
-        for b in benches:
-            jar = jar_of(b)
-            if cls_of is None:
-                # Chopin: the driver named in the benchmark's config.
-                with zipfile.ZipFile(jar) as z:
-                    cnf = z.read('META-INF/cnf/%s.cnf' % b).decode()
-                cls = re.search(r'class\s+([\w.$]+)', cnf).group(1)
-            else:
-                cls = cls_of(b)
-            if not class_in(jar, cls):
-                print('ERROR: %s: no driver %s in %s' % (b, cls, jar), file=sys.stderr)
-                status = 1
-                continue
-            write(out_of(b), b, cls, jar, driver_entry_points(jar, cls))
-    return status
+    if len(sys.argv) != 5:
+        sys.exit(__doc__)
+    jar, cls, out, bench = sys.argv[1:]
+    with zipfile.ZipFile(jar) as z:
+        if cls.replace('.', '/') + '.class' not in z.namelist():
+            sys.exit('%s: no driver %s in %s' % (bench, cls, jar))
+    entries = driver_entry_points(jar, cls)
+    if not entries:
+        sys.exit('%s: driver %s has no entry points' % (bench, cls))
+    write(out, bench, cls, entries)
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    main()

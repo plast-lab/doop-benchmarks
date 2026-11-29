@@ -1,0 +1,6 @@
+# Entry points of h2o's DaCapo harness driver org.dacapo.harness.H2O,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.H2O: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.H2O: void iterate(java.lang.String)>
+<org.dacapo.harness.H2O: void postIteration(java.lang.String)>
+<org.dacapo.harness.H2O: void prepare(java.lang.String)>

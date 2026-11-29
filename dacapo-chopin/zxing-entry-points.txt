@@ -1,0 +1,5 @@
+# Entry points of zxing's DaCapo harness driver org.dacapo.harness.Zxing,
+# for Doop's --entry-points. Written by generate-dacapo-entry-points.py.
+<org.dacapo.harness.Zxing: void <init>(org.dacapo.parser.Config,java.io.File,java.io.File)>
+<org.dacapo.harness.Zxing: void iterate(java.lang.String)>
+<org.dacapo.harness.Zxing: void prepare(java.lang.String)>
