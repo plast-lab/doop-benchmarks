@@ -99,6 +99,14 @@ Layout:
   sources, and its entry points); `dacapo-chopin/harness/` holds the common harness and
   its libraries.
 
+## Test programs
+
+- `doop-tests/`: the programs of Doop's server-analysis tests (sources and built jars;
+  Doop's tests read them from `SERVER_ANALYSIS_TESTS_DIR`). `009-native` keeps its
+  prebuilt `libhello.so` libraries but not the Android NDK toolchain that built them.
+- `android-benchmarks/`: the APKs and heap dump of Doop's Android tests, and scripts
+  for preparing and profiling APKs.
+
 ## Maintainer scripts
 
 - `split-large-files.sh [FILE...]`: stores files larger than GitHub allows as parts
