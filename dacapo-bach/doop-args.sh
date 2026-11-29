@@ -24,5 +24,13 @@ ARGS=(-i "${DIR}/${BENCH}.jar" -l "${DIR}/${BENCH}-deps.jar"
       --main Harness --discover-main-methods
       --entry-points "${DIR}/${BENCH}-entry-points.txt"
       --regex "${REGEX}" --platform "${PLATFORM:-java_8}")
-[ "${TAMIFLEX}" = 1 ] && ARGS+=(--tamiflex "${DIR}/${BENCH}-tamiflex${TAMIFLEX_SIZE:+-${TAMIFLEX_SIZE}}.log")
+if [ "${TAMIFLEX}" = 1 ]; then
+    LOG="${DIR}/${BENCH}-tamiflex${TAMIFLEX_SIZE:+-${TAMIFLEX_SIZE}}.log"
+    if [ ! -f "${LOG}" ]; then
+        SIZES="$(cd "${DIR}" && ls "${BENCH}"-tamiflex-*.log 2>/dev/null | sed "s/^${BENCH}-tamiflex-//; s/\.log$//" | tr '\n' ' ' || true)"
+        echo "No TamiFlex log ${LOG}: ${BENCH} has the default log${SIZES:+ and TAMIFLEX_SIZE=${SIZES% }}." >&2
+        exit 1
+    fi
+    ARGS+=(--tamiflex "${LOG}")
+fi
 echo "${ARGS[@]}"
